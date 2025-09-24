@@ -21,6 +21,14 @@ export async function GET(request: NextRequest) {
 
   const { sort_by, sort_order, keywords } = parsed.data;
 
+  // For testing error state
+  if (keywords === 'test_error') {
+    return NextResponse.json(
+      { error: 'Something went wrong, try again later' },
+      { status: 400 },
+    );
+  }
+
   const result = filterAndSortOrders(data, {
     sort_by: sort_by,
     sort_order: (sort_order ?? 'asc'),
