@@ -1,0 +1,37 @@
+[
+  {
+    "id": "o-1001",
+    "customer": "Ana Silva",
+    "status": "pending", 
+    "total": 4599,
+    "createdAt": "2025-07-15T10:23:00Z"
+  },
+  {
+    "id": "o-1002", 
+    "customer": "Paolo Rossi",
+    "status": "fulfilled",
+    "total": 12999,
+    "createdAt": "2025-06-02T08:10:00Z"
+  },
+  {
+    "id": "o-1003",
+    "customer": "Marcos Li", 
+    "status": "cancelled",
+    "total": 2599,
+    "createdAt": "2025-07-20T13:45:00Z"
+  },
+  {
+    "id": "o-1004",
+    "customer": "Jenny Park",
+    "status": "fulfilled",
+    "total": 8999,
+    "createdAt": "2025-05-30T15:05:00Z"
+  },
+  {
+    "id": "o-1005",
+    "customer": "Sara Chen",
+    "status": "pending",
+    "total": 1999,
+    "createdAt": "2025-07-28T12:00:00Z"
+  }
+]
